@@ -23,8 +23,11 @@ uv run jupyter notebook monet_cyclegan.ipynb
 ```
 The notebook downloads the data, trains the model, saves `monet_generator.keras` and writes `images.zip` for submission.
 
-## Samples
-See the `samples/` folder.
+## Result
+
+Generated Monet-style image (left) and the original photo (right):
+
+![Monet-style result](samples/test_result.png)
 
 ## Pretrained model
 Trained weights (~218 MB) are too large for git. Add a download link here (Hugging Face / GitHub Releases).
